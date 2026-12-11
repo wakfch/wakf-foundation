@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import logo from '../assets/logo.jpg';
+import { OPEN_COOKIE_SETTINGS } from '../analytics';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -69,13 +70,19 @@ export default function Footer() {
           <p style={{ fontSize: 12, color: 'rgba(255,255,255,.65)' }}>
             {t('footer.copyright', { year: new Date().getFullYear() })}
           </p>
-          <div style={{ display: 'flex', gap: 'var(--space-5)' }}>
+          <div style={{ display: 'flex', gap: 'var(--space-5)', flexWrap: 'wrap' }}>
             {[[t('footer.privacy'), '/confidentialite'], [t('footer.legal'), '/mentions-legales']].map(([label, to]) => (
               <Link key={to} to={to} style={{ fontSize: 12, color: 'rgba(255,255,255,.65)', transition: 'color .2s' }}
                 onMouseEnter={e => e.target.style.color = 'rgba(255,255,255,.8)'}
                 onMouseLeave={e => e.target.style.color = 'rgba(255,255,255,.65)'}
               >{label}</Link>
             ))}
+            {/* Rouvre la bannière de cookies pour accepter ou retirer le consentement à Google Analytics */}
+            <button type="button" onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS))}
+              style={{ fontSize: 12, color: 'rgba(255,255,255,.65)', transition: 'color .2s', background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'inherit' }}
+              onMouseEnter={e => e.target.style.color = 'rgba(255,255,255,.8)'}
+              onMouseLeave={e => e.target.style.color = 'rgba(255,255,255,.65)'}
+            >{t('footer.cookieSettings')}</button>
           </div>
         </div>
       </div>

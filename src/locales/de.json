@@ -66,10 +66,11 @@
     "contactOffice": "Kontaktbüro",
     "copyright": "© {{year}} Fondation Wakef Suisse · CHE-114.901.246",
     "privacy": "Datenschutz",
+    "cookieSettings": "Cookie-Einstellungen",
     "legal": "Impressum"
   },
   "cookies": {
-    "text": "Wir verwenden Cookies, um Ihr Erlebnis zu verbessern. Wenn Sie fortfahren, stimmen Sie unserer Verwendung von Cookies zu.",
+    "text": "Mit Ihrer Einwilligung verwenden wir Google Analytics, um die Besuche der Website zu messen. Wenn Sie ablehnen, werden keine Analyse-Cookies gesetzt.",
     "policy": "Datenschutzerklärung",
     "refuse": "Ablehnen",
     "accept": "Alle Cookies akzeptieren"
@@ -1193,11 +1194,11 @@
       },
       {
         "title": "3. Zwecke der Bearbeitung",
-        "content": "Ihre Daten werden verwendet, um Ihre Spende zu bearbeiten und eine Spendenbescheinigung auszustellen, um Ihre Kontaktanfragen zu beantworten, um unseren Newsletter zu versenden (mit Ihrer Einwilligung) und um unsere gesetzlichen Pflichten (Steuern, Buchhaltung) zu erfüllen."
+        "content": "Ihre Daten werden verwendet, um Ihre Spende zu bearbeiten und eine Spendenbescheinigung auszustellen, um Ihre Kontaktanfragen zu beantworten, um unseren Newsletter zu versenden (mit Ihrer Einwilligung), um die Besuche der Website mit Google Analytics zu messen (mit Ihrer Einwilligung) und um unsere gesetzlichen Pflichten (Steuern, Buchhaltung) zu erfüllen."
       },
       {
         "title": "4. Rechtsgrundlagen",
-        "content": "Die Bearbeitung stützt sich auf: Ihre Einwilligung (Newsletter), die Erfüllung eines Vertrags (Spenden), unsere gesetzlichen Pflichten (Spendenbescheinigungen, Buchhaltung) sowie unser berechtigtes Interesse (Sicherheit und Verbesserung des Angebots)."
+        "content": "Die Bearbeitung stützt sich auf: Ihre Einwilligung (Newsletter und Reichweitenmessung), die Erfüllung eines Vertrags (Spenden), unsere gesetzlichen Pflichten (Spendenbescheinigungen, Buchhaltung) sowie unser berechtigtes Interesse (Sicherheit und Verbesserung des Angebots)."
       },
       {
         "title": "5. Aufbewahrungsdauer",
@@ -1205,22 +1206,22 @@
       },
       {
         "title": "6. Weitergabe der Daten",
-        "content": "Ihre Daten werden niemals verkauft. Sie können weitergegeben werden an: Formspree (Bearbeitung der Formulare), Mailchimp (Newsletter) und die Schweizer Steuerbehörden (ausschliesslich für Spendenbescheinigungen)."
+        "content": "Ihre Daten werden niemals verkauft. Sie können weitergegeben werden an: Formspree (Bearbeitung der Formulare), Mailchimp (Newsletter), Google (Reichweitenmessung mit Google Analytics, nur mit Ihrer Einwilligung) und die Schweizer Steuerbehörden (ausschliesslich für Spendenbescheinigungen)."
       },
       {
         "title": "7. Ihre Rechte",
         "content": "Gemäss DSGVO und DSG haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Datenübertragbarkeit und Widerspruch. Um diese Rechte auszuüben, schreiben Sie uns an info@wakf.ch."
       },
       {
-        "title": "8. Cookies",
-        "content": "Unsere Website verwendet ausschliesslich technisch notwendige Cookies (keine Werbecookies und keine Cookies zur Nachverfolgung durch Dritte). Sie können Cookies in Ihrem Browser deaktivieren."
+        "title": "8. Cookies und Reichweitenmessung",
+        "content": "Unsere Website verwendet technisch notwendige Cookies. Nur mit Ihrer Einwilligung verwendet sie zudem Google Analytics 4, einen Dienst der Google Ireland Limited, um die Besuche zu messen: aufgerufene Seiten, Dauer der Besuche, Gerätetyp und Land der Verbindung. Google Analytics wird erst geladen, nachdem Sie im Cookie-Banner zugestimmt haben; wenn Sie ablehnen, werden keine Daten an Google übermittelt. Diese Daten können von Google ausserhalb der Schweiz und der Europäischen Union bearbeitet werden, mit den vertraglichen Garantien gemäss DSGVO und DSG. Sie können Ihre Einwilligung jederzeit über den Link « Cookie-Einstellungen » am Ende jeder Seite widerrufen: Die Erfassung wird dann beendet und die Cookies von Google Analytics werden gelöscht. Wir verwenden keine Werbecookies."
       },
       {
         "title": "9. Kontakt und Beschwerden",
         "content": "Bei Fragen wenden Sie sich an: info@wakf.ch · +41 79 379 96 46. Sie können zudem beim Eidgenössischen Datenschutz und Öffentlichkeitsbeauftragten (EDÖB) eine Beschwerde einreichen."
       }
     ],
-    "updated": "Letzte Aktualisierung: Januar 2025 · Kontakt: "
+    "updated": "Letzte Aktualisierung: Dezember 2026 · Kontakt: "
   },
   "legalNotice": {
     "hero": {

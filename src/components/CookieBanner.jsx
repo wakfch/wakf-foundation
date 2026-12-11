@@ -1,18 +1,24 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { getConsent, setConsent, loadAnalytics, disableAnalytics, OPEN_COOKIE_SETTINGS } from '../analytics';
 
 export default function CookieBanner() {
   const { t } = useTranslation();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const stored = localStorage.getItem('wakef_cookies');
+    const stored = getConsent();
+    if (stored === 'accepted') loadAnalytics();   // consentement donné lors d'une visite précédente
     if (!stored) setVisible(true);
+    // Lien « Gérer les cookies » du pied de page : rouvre la bannière pour modifier le choix
+    const open = () => setVisible(true);
+    window.addEventListener(OPEN_COOKIE_SETTINGS, open);
+    return () => window.removeEventListener(OPEN_COOKIE_SETTINGS, open);
   }, []);
 
-  const accept = () => { localStorage.setItem('wakef_cookies', 'accepted'); setVisible(false); };
-  const refuse = () => { localStorage.setItem('wakef_cookies', 'refused'); setVisible(false); };
+  const accept = () => { setConsent('accepted'); loadAnalytics(); setVisible(false); };
+  const refuse = () => { setConsent('refused'); disableAnalytics(); setVisible(false); };
 
   if (!visible) return null;
 

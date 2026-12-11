@@ -66,10 +66,11 @@
     "contactOffice": "Bureau de contact",
     "copyright": "© {{year}} Fondation Wakef Suisse · CHE-114.901.246",
     "privacy": "Confidentialité",
+    "cookieSettings": "Gérer les cookies",
     "legal": "Mentions légales"
   },
   "cookies": {
-    "text": "Nous utilisons des cookies pour améliorer votre expérience. En continuant, vous acceptez notre utilisation des cookies.",
+    "text": "Avec votre accord, nous utilisons Google Analytics pour mesurer la fréquentation du site. Si vous refusez, aucun cookie de mesure d'audience n'est déposé.",
     "policy": "Politique de confidentialité",
     "refuse": "Refuser",
     "accept": "Accepter tous les cookies"
@@ -1193,11 +1194,11 @@
       },
       {
         "title": "3. Finalités du traitement",
-        "content": "Vos données sont utilisées pour : traiter votre don et émettre un reçu fiscal, répondre à vos demandes de contact, envoyer notre newsletter (avec votre consentement), et satisfaire nos obligations légales (fiscales, comptables)."
+        "content": "Vos données sont utilisées pour : traiter votre don et émettre un reçu fiscal, répondre à vos demandes de contact, envoyer notre newsletter (avec votre consentement), mesurer la fréquentation du site avec Google Analytics (avec votre consentement), et satisfaire nos obligations légales (fiscales, comptables)."
       },
       {
         "title": "4. Bases légales",
-        "content": "Le traitement est fondé sur : votre consentement (newsletter), l'exécution d'un contrat (dons), nos obligations légales (reçus fiscaux, comptabilité), et notre intérêt légitime (sécurité et amélioration du service)."
+        "content": "Le traitement est fondé sur : votre consentement (newsletter et mesure d'audience), l'exécution d'un contrat (dons), nos obligations légales (reçus fiscaux, comptabilité), et notre intérêt légitime (sécurité et amélioration du service)."
       },
       {
         "title": "5. Durée de conservation",
@@ -1205,22 +1206,22 @@
       },
       {
         "title": "6. Partage des données",
-        "content": "Vos données ne sont jamais vendues. Elles peuvent être partagées avec : Formspree (traitement des formulaires), Mailchimp (newsletter), et les autorités fiscales suisses (reçus fiscaux uniquement)."
+        "content": "Vos données ne sont jamais vendues. Elles peuvent être partagées avec : Formspree (traitement des formulaires), Mailchimp (newsletter), Google (mesure d'audience avec Google Analytics, uniquement avec votre consentement), et les autorités fiscales suisses (reçus fiscaux uniquement)."
       },
       {
         "title": "7. Vos droits",
         "content": "Conformément au RGPD et à la LPD, vous avez le droit d'accès, de rectification, de suppression, de portabilité et d'opposition. Pour exercer ces droits, contactez-nous à info@wakf.ch."
       },
       {
-        "title": "8. Cookies",
-        "content": "Notre site utilise uniquement des cookies techniques nécessaires au fonctionnement (pas de cookies publicitaires ou de suivi tiers). Vous pouvez désactiver les cookies dans votre navigateur."
+        "title": "8. Cookies et mesure d'audience",
+        "content": "Notre site utilise des cookies techniques nécessaires à son fonctionnement. Avec votre consentement uniquement, il utilise aussi Google Analytics 4, un service de Google Ireland Limited, pour mesurer sa fréquentation : pages consultées, durée des visites, type d'appareil et pays de connexion. Google Analytics n'est chargé qu'après votre accord dans la bannière de cookies ; si vous refusez, aucune donnée n'est transmise à Google. Ces données peuvent être traitées par Google en dehors de la Suisse et de l'Union européenne, avec les garanties contractuelles prévues par le RGPD et la LPD. Vous pouvez retirer votre consentement à tout moment avec le lien « Gérer les cookies » en bas de chaque page : le suivi s'arrête alors et les cookies de Google Analytics sont supprimés. Nous n'utilisons aucun cookie publicitaire."
       },
       {
         "title": "9. Contact et réclamations",
         "content": "Pour toute question, contactez : info@wakf.ch · +41 79 379 96 46. Vous pouvez également déposer une réclamation auprès du Préposé fédéral à la protection des données (PFPDT)."
       }
     ],
-    "updated": "Dernière mise à jour : janvier 2025 · Contact : "
+    "updated": "Dernière mise à jour : décembre 2026 · Contact : "
   },
   "legalNotice": {
     "hero": {

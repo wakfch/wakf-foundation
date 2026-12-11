@@ -66,10 +66,11 @@
     "contactOffice": "Contact office",
     "copyright": "© {{year}} Fondation Wakef Suisse · CHE-114.901.246",
     "privacy": "Privacy",
+    "cookieSettings": "Cookie settings",
     "legal": "Legal notice"
   },
   "cookies": {
-    "text": "We use cookies to improve your experience. By continuing, you accept our use of cookies.",
+    "text": "With your consent, we use Google Analytics to measure visits to the site. If you decline, no analytics cookies are set.",
     "policy": "Privacy policy",
     "refuse": "Decline",
     "accept": "Accept all cookies"
@@ -1193,11 +1194,11 @@
       },
       {
         "title": "3. Purposes of the processing",
-        "content": "Your data is used to: process your donation and issue a tax receipt, answer your enquiries, send our newsletter (with your consent), and meet our legal obligations (tax and accounting)."
+        "content": "Your data is used to: process your donation and issue a tax receipt, answer your enquiries, send our newsletter (with your consent), measure visits to the site with Google Analytics (with your consent), and meet our legal obligations (tax and accounting)."
       },
       {
         "title": "4. Legal bases",
-        "content": "The processing is based on: your consent (newsletter), the performance of a contract (donations), our legal obligations (tax receipts, accounting), and our legitimate interest (security and improvement of the service)."
+        "content": "The processing is based on: your consent (newsletter and audience measurement), the performance of a contract (donations), our legal obligations (tax receipts, accounting), and our legitimate interest (security and improvement of the service)."
       },
       {
         "title": "5. Retention period",
@@ -1205,22 +1206,22 @@
       },
       {
         "title": "6. Sharing of the data",
-        "content": "Your data is never sold. It may be shared with: Formspree (processing of the forms), Mailchimp (newsletter), and the Swiss tax authorities (for tax receipts only)."
+        "content": "Your data is never sold. It may be shared with: Formspree (processing of the forms), Mailchimp (newsletter), Google (audience measurement with Google Analytics, only with your consent), and the Swiss tax authorities (for tax receipts only)."
       },
       {
         "title": "7. Your rights",
         "content": "Under the GDPR and the FADP, you have the right of access, rectification, erasure, portability and objection. To exercise these rights, write to us at info@wakf.ch."
       },
       {
-        "title": "8. Cookies",
-        "content": "Our site uses only the technical cookies needed for it to work (no advertising cookies and no third party tracking). You can disable cookies in your browser."
+        "title": "8. Cookies and audience measurement",
+        "content": "Our site uses the technical cookies needed for it to work. Only with your consent, it also uses Google Analytics 4, a service of Google Ireland Limited, to measure visits: pages viewed, length of visits, type of device and country of connection. Google Analytics is only loaded after you accept in the cookie banner; if you decline, no data is sent to Google. This data may be processed by Google outside Switzerland and the European Union, with the contractual safeguards required by the GDPR and the FADP. You can withdraw your consent at any time with the “Cookie settings” link at the bottom of every page: tracking then stops and the Google Analytics cookies are deleted. We do not use any advertising cookies."
       },
       {
         "title": "9. Contact and complaints",
         "content": "For any question, please write to: info@wakf.ch · +41 79 379 96 46. You may also lodge a complaint with the Federal Data Protection and Information Commissioner (FDPIC)."
       }
     ],
-    "updated": "Last updated: January 2025 · Contact: "
+    "updated": "Last updated: December 2026 · Contact: "
   },
   "legalNotice": {
     "hero": {
